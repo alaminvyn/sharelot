@@ -4,6 +4,10 @@ ShareLot is a shared workspace for allocating surplus food across recipient requ
 
 The interface supports wallet-free finalized round lookup, role-aware coordinator and recipient actions, SDK fee estimation, guarded wallet submission, persistent transaction tracking, and receipt readback. A successful leader return is not treated as success: the UI checks consensus, finality, and the committed contract state separately.
 
+## Production app
+
+The live interface is at [sharelot.vercel.app](https://sharelot.vercel.app/). The current production deployment was uploaded as a static build to Vercel Hobby. GitHub automatic deployments are not connected, so future frontend releases require rebuilding and uploading the `dist/` output through Vercel.
+
 ## Verified demonstration
 
 The following is owner-verified Hosted Studionet evidence, saved in the interface and distinguished from a live readback:
