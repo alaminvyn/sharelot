@@ -1,0 +1,13 @@
+{
+  "name": "sharelot",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "test": "node --test tests/frontend/integration.test.js",
+    "qa": "node tests/frontend/visual.mjs"
+  },
+  "dependencies": { "genlayer-js": "2.2.0" },
+  "devDependencies": { "vite": "6.4.6", "playwright-core": "1.65.2" }
+}
