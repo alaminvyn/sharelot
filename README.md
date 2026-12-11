@@ -8,6 +8,17 @@ The interface supports wallet-free finalized round lookup, role-aware coordinato
 
 The live interface is at [sharelot.vercel.app](https://sharelot.vercel.app/). The current production deployment was uploaded as a static build to Vercel Hobby. GitHub automatic deployments are not connected, so future frontend releases require rebuilding and uploading the `dist/` output through Vercel.
 
+## Verified production-wallet workflow
+
+On Hosted Studionet (chain ID `61999`), the owner verified the fresh round `sharelot-wallet-verify-01`:
+
+- Round creation in GenLayer Studio: [`0x2535a0627a0ac2640df48c7af55662792605c764f55c476bee1995619a0e2ae5`](https://genlayer-explorer.vercel.app/tx/0x2535a0627a0ac2640df48c7af55662792605c764f55c476bee1995619a0e2ae5)
+- Recipient request submitted through the production website using MetaMask: [`0x4fb8fd677a27eef1712ceb7138e2e07fc7aadca305b91b395968064f7c04d917`](https://genlayer-explorer.vercel.app/tx/0x4fb8fd677a27eef1712ceb7138e2e07fc7aadca305b91b395968064f7c04d917). Its receipt finalized with `MAJORITY_AGREE` and `FINISHED_WITH_RETURN`; the committed request was 4 units.
+- Coordinator allocation in GenLayer Studio: [`0x5eb297223e020f4cb4d2a56635f689eeb35cb39b91e04c815483a13109803c1b`](https://genlayer-explorer.vercel.app/tx/0x5eb297223e020f4cb4d2a56635f689eeb35cb39b91e04c815483a13109803c1b)
+- Owner-verified finalized readback: 6 units of `rice-wallet-01`; 4 allocated to the recipient at tier 2; 2 remaining. Inventory conservation was verified.
+
+The coordinator's writes were performed in Studio; the recipient request was made through the production website. MetaMask security warnings remain unresolved and must not be bypassed. These are Hosted Studionet results, not a claim of public-testnet deployment. ShareLot does not verify physical food delivery.
+
 ## Verified demonstration
 
 The following is owner-verified Hosted Studionet evidence, saved in the interface and distinguished from a live readback:
